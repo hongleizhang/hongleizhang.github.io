@@ -47,6 +47,8 @@ Comments and contributions are welcome.
   This repository collects a curated list of must-read papers on recommender system. 
 - [RSTutorials-RSAlgorithms](https://github.com/hongleizhang/RSAlgorithms) [![](https://img.shields.io/github/stars/hongleizhang/RSAlgorithms?style=flat&label=Stars&logo=github&labelColor=f6f6f6&color=9cf&logoColor=020d12)](https://github.com/hongleizhang/RSAlgorithms) \
   This repository collects a set of algorithms about traditional and social recommender system.
+- [RSTutorials-DCRec](https://github.com/hongleizhang/DCRec) [![](https://img.shields.io/github/stars/hongleizhang/DCRec?style=flat&label=Stars&logo=github&labelColor=f6f6f6&color=9cf&logoColor=020d12)](https://github.com/hongleizhang/DCRec) \
+  This repository collects a curated list of papers about on-cloud, on-device and device-cloud collaborative recommender system.
 
 
 # 📝 Selected Publications and Preprints 
@@ -177,7 +179,7 @@ $^{\ast}$ indicates equal contribution, $^{\dagger}$ indicates corresponding aut
 ## Survey Papers
 
 - [Device-Cloud Collaborative Intelligence in Recommender Systems: A Systematic Survey in the Large Model Era](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7700138) \
-  `Arxiv 2026` | [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7700138) \
+  `Arxiv 2026` | [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7700138) [Code](https://github.com/hongleizhang/DCRec) \
   **Honglei Zhang**, Jundong Chen, Yuxuan Liu, Kang Fu, Jun Wu, Shuai An, Enneng Yang, Han Yu, Philip S. Yu, Yidong Li.
 
 - [A Survey of Personalized Federated Foundation Models for Privacy-Preserving Recommendation](https://arxiv.org/pdf/2506.11563) \
