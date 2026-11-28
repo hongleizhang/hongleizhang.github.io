@@ -245,7 +245,7 @@ $^{\ast}$ indicates equal contribution, $^{\dagger}$ indicates corresponding aut
   - ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2026
   - International ACM Conference on Knowledge and Information Management (CIKM) 2026
   - Conference on Neural Information Processing Systems (NeurIPS) 2024, 2025
-  - International Conference on Machine Learning (ICML) 2024, 2025
+  - International Conference on Machine Learning (ICML) 2024, 2025, 2027
   - ACM Special Interest Group on Information Retrieval (SIGIR) 2025
   - ACM SIGIR Conference on Information Retrieval in the Asia Pacific (SIGIR-AP) 2025
     
