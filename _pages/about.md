@@ -78,7 +78,7 @@ $^{\ast}$ indicates equal contribution, $^{\dagger}$ indicates corresponding aut
 ## Conference Papers
 
 - [When Semantics Fall Short: Persona-Guided Cross-Domain Sequential Recommendation with Large Language Models](https://arxiv.org/abs/2610.25221) \
-  `Arxiv 2026` | [Paper](https://arxiv.org/pdf/2610.25221)   \
+  `AAAI 2027` | [Paper](https://arxiv.org/pdf/2610.25221)   \
   Jundong Chen, **Honglei Zhang**, Shuai An, Enneng Yang, Han Yu.
   
 - [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://arxiv.org/abs/2604.13573) \
@@ -257,6 +257,7 @@ $^{\ast}$ indicates equal contribution, $^{\dagger}$ indicates corresponding aut
   - IEEE Transactions on Neural Networks and Learning Systems (TNNLS)
   - IEEE Transactions on Intelligent Transportation Systems (TITS)
   - IEEE Transactions on Industrial Informatics (TII)
+  - IEEE Transactions on Artificial Intelligence (TAI)
   - IEEE Internet of Things Journal (IOTJ)
   - Information Sciences (INS)
   - Neurocomputing (NEUCOM)
