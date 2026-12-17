@@ -80,6 +80,10 @@ $^{\ast}$ indicates equal contribution, $^{\dagger}$ indicates corresponding aut
 - [When Semantics Fall Short: Persona-Guided Cross-Domain Sequential Recommendation with Large Language Models](https://arxiv.org/abs/2610.25221) \
   `AAAI 2027` | [Paper](https://arxiv.org/pdf/2610.25221)   \
   Jundong Chen, **Honglei Zhang**, Shuai An, Enneng Yang, Han Yu.
+
+- [Beyond Construct-Then-Train: Correction Budgeting and Reweighting for Hallucination Mitigation in LVLMs](#) \
+  `AAAI 2027` | [Paper](#)   \
+  Yundi Yang, Shuai An, **Honglei Zhang**, Shenyuan Ren, Feng Liu, Yidong Li.
   
 - [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://arxiv.org/abs/2604.13573) \
   `MM 2026` | [Paper](https://arxiv.org/abs/2604.13573)   \
